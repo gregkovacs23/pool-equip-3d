@@ -138,7 +138,7 @@
     <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3 pb-3 border-b border-[var(--border)]">
       <div class="min-w-0">
         <div class="text-xs font-semibold tracking-wider uppercase text-[var(--muted-foreground)]">
-          CUSTOM RESORT POOL & WAVE POOL • DREW REV 5 / 3D REV 6 / SPA-1 REV 6 / E-1 REV 7 • 100% HAYWARD 8-PUMP WET-SIDE • 23x GVA-24 (4 OMNIPL + 19 DIN-RAIL)
+          SPLIT-LEVEL POOL &amp; WAVE PLANT • DREW REV 5 / 3D REV 6 / SPA-1 REV 6 / E-1 REV 7 • 100% HAYWARD 8-PUMP WET-SIDE • 23x GVA-24 (4 OMNIPL + 19 DIN-RAIL)
         </div>
         <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-[var(--foreground)] mt-0.5">
           Backyard Pool &amp; Wave Pool: Complete Isometric Plumbing &amp; Flow Schematic
@@ -160,7 +160,7 @@
     <div class="space-y-2">
       <div id="modeButtons" class="flex flex-wrap items-center gap-1.5"></div>
 
-      <!-- CONTROLS ROW 2: AUTO-CYCLE, OVERLAYS, BUG DEMO & VIEW TABS -->
+      <!-- CONTROLS ROW 2: AUTO-CYCLE, OVERLAYS & VIEW TABS -->
       <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
         <div class="flex flex-wrap items-center gap-1.5">
           <button id="btnAutoCycle" type="button" class="px-3 py-1.5 rounded-md text-xs font-semibold border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:opacity-90 transition">
@@ -175,9 +175,6 @@
           </button>
           <button id="ovWaves" type="button" class="px-2.5 py-1.5 rounded-md text-xs font-semibold border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] transition">
             + Wave Machine ON (Closes V23 &amp; Pauses HP #5)
-          </button>
-          <button id="btnFailDemo" type="button" class="px-2.5 py-1.5 rounded-md text-xs font-semibold border transition" style="border-color:rgba(220,38,38,0.45);background:rgba(220,38,38,0.08);color:#dc2626;">
-            ⚠ Old Shared-Header Cross-Mix (Why Separate V5/V10)
           </button>
         </div>
 
@@ -334,7 +331,7 @@
       vel: "2.9-5.7 ft/s",
       sweep: false,
       color: "#f59e0b",
-      note: "Zero extra trench! Ties P1 4\" Calm Return via -ck + manual trim valve into 2\" Quiet Spa Heat line for all-day 360 glass-edge mirror sheen (Paramount BBQ Dome #1 flushes spa daily too).",
+      note: "Pad-mounted 1-1/2\" loop (-ck + manual trim ball valve) feeds P1 4\" Calm Return water into the 2\" Quiet Spa Heat line for continuous 360 glass-edge mirror overflow (Paramount BBQ Dome #1 also flushes the spa daily).",
       pts: [[640,268],[690,335],[875,288],[1112,240]]
     },
     {
@@ -346,7 +343,7 @@
       vel: "4.3 / 4.7 / 4.1 ft/s",
       sweep: true,
       color: "#2563eb",
-      note: "Leaves 7'-0\" spa floor clear! 6x AquaStar WAV9xxx (224 GPM wall) on calf-free bench risers >=54\" apart: P1=S3&S5 (3\"), P2=S2&S7 (3\"), P3=S6&S8 (4\"). Sweep 90s mandatory.",
+      note: "Open 7'-0\" spa floor for pop-up heads; 6x AquaStar WAV9xxx (224 GPM wall) mounted on vertical bench risers >=54\" apart: P1=S3&S5 (3\"), P2=S2&S7 (3\"), P3=S6&S8 (4\"). Sweep 90s mandatory.",
       pts: [[1142,248],[875,320],[615,435],[414,380],[414,312]],
       pts2: [[875,320],[312,350],[362,368]]
     },
@@ -359,7 +356,7 @@
       vel: "4.3 / 4.7 / 5.0 ft/s",
       sweep: true,
       color: "#dc2626",
-      note: "Upsizing Arch A & B to 3\" w/ Sweep 90s saves 8.2-10.1 ft head; P2 upgraded to 4 HP HCP3040VSP (+22-27 ft spare head!). Contiguous 120-deg arcs w/ BBQ blower air.",
+      note: "3\" Arch A (98 GPM on P1) and 3\" Arch B (109 GPM on P2 4 HP HCP3040VSP, +22-27 ft head margin) with mandatory Sweep 90s + 2-1/2\" Arch C (74 GPM on P3). Contiguous 120-deg arcs fed by BBQ blower air.",
       pts: [[618,225],[865,250],[1125,212]],
       pts2: [[445,332],[865,266],[1150,222]]
     },
@@ -410,7 +407,7 @@
       vel: "4.0 ft/s (+7.0' margin)",
       sweep: false,
       color: "#14b8a6",
-      note: "Upsized to 4\" due to real-90s TDH audit (saves 13.4 ft vs 3\"!). Exits West filter wall directly to 3x Wave Paramount Domes (10'-15' run, West of all heaters & Bellagio sleeves).",
+      note: "4\" F3+F4 parallel manifold and 4\" 25' North Bench stub (+7.0 to +13.2 ft head margin) exit the West filter wall directly to the 3x Wave Paramount Domes (10'-15' physical run).",
       pts: [[414,295],[278,255],[298,162],[745,465],[1215,440]]
     },
     {
@@ -460,13 +457,13 @@
       sweep: false,
       color: "#d97706",
       dashed: true,
-      note: "Tucked inside unused BBQ trash bay w/ +29\" Hartford Loop + check valve feeding Back Jets ONLY (9x Foot & 4x Option A Calf stay 100% water-only).",
+      note: "Mounted inside BBQ cabinet bay with +29\" Hartford Loop and check valve feeding Back Arcs A, B, C (9x Foot & 4x Option A Calf are 100% water-only).",
       pts: [[968,172],[1050,175],[1126,205]]
     }
   ];
 
   // ============================================================================
-  // 2. OPERATING MODES (10 REAL MODES + OLD-HEADER FAIL DEMO)
+  // 2. OPERATING MODES (10 LIVE SYSTEM MODES)
   // ============================================================================
   const MODES = [
     {
@@ -532,7 +529,7 @@
         ["Pop-Up Coordination", "Calm Domes Paused", "P3 Calm paused (Wave Domes 100% free!)"],
         ["Cross-Pool Mixing", "0.0 GPM (100% Calm)", "V8 isolates Wave MD#2 & SK#2 completely"]
       ],
-      explain: "MODE C — CALM POOL HEAT-BOOST (100% CALM-TO-CALM, ZERO EXTRA TRENCHES): V8 flips P2 suction onto the 4\"->3\" pad bridge off Calm Wall MD #3 (2.7 ft/s, shutting off Wave MD #2 & SK#2), and V10 diverts P2's 3x Reverse-Return HPs into the 4\" Calm Return Trunk alongside P1 (2x HP + 500k Gas) at 5.2 ft/s. Automation auto-pauses P3 Calm pop-ups during Calm-Boost so Calm Wall MD #3 stays at 2.7 ft/s (while Wave pop-ups can still run freely).",
+      explain: "MODE C — CALM POOL HEAT-BOOST (100% CALM-TO-CALM, PAD-MOUNTED BRIDGE): V8 flips P2 suction onto the 4\"->3\" pad bridge off Calm Wall MD #3 (2.7 ft/s, shutting off Wave MD #2 & SK#2), and V10 diverts P2's 3x Reverse-Return HPs into the 4\" Calm Return Trunk alongside P1 (2x HP + 500k Gas) at 5.2 ft/s. Automation auto-pauses P3 Calm pop-ups during Calm-Boost so Calm Wall MD #3 stays at 2.7 ft/s (while Wave pop-ups can still run freely).",
       valves: {
         V1:"Pool", V2:"Calm MD#1 + SK#1 (100G)", V3:"500k GAS / SOLAR", V4:"Pool Return", V5:"4\" CALM TRUNK", V6:"Quiet Ret",
         V7:"Pool", V8:"CALM MD#3 BRIDGE (105G)", V9:"Pool Return", V10:"4\" CALM TRUNK", V23:"Isolated by V8",
@@ -577,7 +574,7 @@
         ["Back Arcs A + B + C", "281 GPM + Air", "24 Back Jets + BBQ +29\" Hartford Blower"],
         ["9x Foot + 4x Calf", "59 + 29 GPM Water", "100% Water-Only • 5/16\" (19–21 mph + trim)"],
         ["P3 Filter Bypass", "0 PSI Filter Loss", "V13 -> 4\" Pad Bypass Header (+10.8' margin)"],
-        ["P2 4 HP Headroom", "+22–27 ft Spare", "HCP3040VSP @ 86% RPM (0.5A less than 2.7HP!)"]
+        ["P2 4 HP Headroom", "+22–27 ft Margin", "HCP3040VSP @ 86% RPM (~9.5A @ 240V)"]
       ],
       explain: "MODE D — 100% INDEPENDENT SPA THERAPY ALL-ON (368 GPM): P1 drives 3\" Arch A (98 GPM), P2 (4 HP HCP3040VSP) drives 3\" Arch B (109 GPM), and P3 (4 HP) pulls 161 GPM from 4\" Bench VGB #3 (S6 & S8) directly around F3/F4 via the 4\" 0-PSI Bypass Header into V16 Arch C (74 GPM), V17 9x Floor Foot Jets (59 GPM, 5/16\" + trim), and V18 4x Option A (2+2 on S1/S4) Calf Jets (29 GPM, 5/16\" + trim). The BBQ 2 HP Silencer Blower feeds air strictly to Back Arcs A, B, C.",
       valves: {
@@ -621,10 +618,10 @@
       kpis: [
         ["P3 Washdown Flow", "95–110 GPM", "Runs ~20 min/day for sand/dust washdown"],
         ["Suction Source", "4\" Calm Wall MD #3", "2.5–2.8 ft/s • 110' West Trench"],
-        ["Active BBQ Valve", "V15 -> Dome #2", "Under Alfa Pizza Oven • Zero long home-runs"],
+        ["Active BBQ Valve", "V15 -> Dome #2", "Under Alfa Pizza Oven • Local 2\" Zone Loops"],
         ["Coverage Zones", "705 sf Dry Beach", "Zone 1A + Zone 1B + 2x Chicken-Coop Steps"],
         ["Thermal Impact", "<0.7°F/day (~1k gal)", "1-click software skip if divider ever in"],
-        ["Trench Savings", "~750+ LF Saved", "2x Domes in BBQ eliminates 12x long 2\" runs"]
+        ["BBQ Zone Routing", "2x Remote Domes", "3\" West Trunk feeds local BBQ Dome #1 & #2"]
       ],
       explain: "MODE E3 — TILED DRY-BEACH & COOP STEPS WASHDOWN (BBQ DOME #2): V15 inside the BBQ Island switches P3's filtered 3\" trunk onto Paramount Dome #2 for 20 minutes/day, sweeping dust and debris off all 705 sq ft of sloped Aquabella tiled dry beach and the 2 chicken-coop steps directly into the pool.",
       valves: {
@@ -644,12 +641,12 @@
       kpis: [
         ["P3 Wave Cleaning", "145–160 GPM", "HCP3040VSP • +7.0 to +13.2 ft Margin!"],
         ["Suction Isolation", "4\" Wave S. Wall #3", "3.6–4.0 ft/s • 60' Short South Wall"],
-        ["4\" Pad + 25' Stub", "4.0 ft/s (Upsized!)", "Saved 13.4 ft vs 3\" under real-90s audit!"],
+        ["4\" Pad + 25' Stub", "4.0 ft/s", "+7.0 to +13.2 ft Field Head Margin"],
         ["3x Wave Domes", "18x 2-1/2\" Risers", "West end of North Pad (10'-15' off F3/F4)"],
         ["Wave Coordination", "Off-Hours Schedule", "Runs when 50 HP Wave Machine is idle"],
         ["Cross-Pool Mixing", "0.0 GPM (100% Wave)", "Can even run during Calm Heat-Boost!"]
       ],
-      explain: "MODE E2 — WAVE POOL IN-FLOOR CLEANING (3x NORTH BENCH DOMES): V12 & V14 flip in sync so P3 pulls 155 GPM from 4\" Wave S. Wall MD #3 (3.9 ft/s), passes through the 4\" F3+F4 parallel manifold, and exits directly out the West filter wall via the upsized 4\" stub (10'-15' physical run) to the 3x Wave Paramount Domes — saving 13.4 ft of head loss even with extra field 90s.",
+      explain: "MODE E2 — WAVE POOL IN-FLOOR CLEANING (3x NORTH BENCH DOMES): V12 & V14 flip in sync so P3 pulls 155 GPM from 4\" Wave S. Wall MD #3 (3.9 ft/s), passes through the 4\" F3+F4 parallel manifold, and exits directly out the West filter wall via the 4\" stub (10'-15' physical run) to the 3x Wave Paramount Domes (+7.0 to +13.2 ft head margin).",
       valves: {
         V1:"Pool", V2:"Calm", V3:"Bypass", V4:"Pool", V5:"4\" Calm", V6:"Quiet Ret",
         V7:"Pool", V8:"Wave", V9:"Pool", V10:"4\" Wave", V23:"OPEN",
@@ -693,10 +690,10 @@
       kpis: [
         ["Murphy 50 HP Waves", "LOGO! 8.4 Cat6 Link", "4.5–5.0' Breakers • Pattern & Height via App"],
         ["V23 Skimmer & HP#5", "V23 AUTO-SHUT!", "Q7 closes SK#2 on pre-start horn; R1 pauses HP#5"],
-        ["Bellagio 17 HP VFDs", "P6(5)+P7(5)+P8(7HP)", "550 GPM Peak • Zero Wave Lockout (~60A avg)"],
+        ["Bellagio 17 HP VFDs", "P6(5)+P7(5)+P8(7HP)", "550 GPM Peak • Simultaneous w/ Waves (~60A avg)"],
         ["6\" Floor Manifold", "4.62 ft/s (Z=11\")", "3x 4\" Wave VGBs + 4\" BYV Wafer Butterflies"],
         ["2x 4\" Bass Trunks", "190' & 160' Full 4\"", "MK 300 #4 & #10: +14.8' margin (26' max plume!)"],
-        ["53-1/2\" NEC Aisle", "0\" Aisle Encroach", "4\" BYV wafers keep 20-1/4\" (>5D) barrels clean"]
+        ["53-1/2\" NEC Aisle", "53-1/2\" Clear Width", "4\" BYV wafers + 20-1/4\" (>5D) straight barrels"]
       ],
       explain: "MURPHY'S WAVES + BELLAGIO 13-JET CHOREOGRAPHY (SIMULTANEOUS): Before the 50 HP Wave Fan starts, S1895/A's pre-start horn (Q7) gives V23 a 10–15 sec head start so Wave Skimmer #2 is 100% shut before the first 5-ft wave forms (stopping air-gulping), while Relay R1 Pole 3 pauses HP #5 on the 400A E-28 service. Simultaneously, P6, P7 & P8 draw 550 GPM @ 4.62 ft/s through the Z=11\" 6\" floor suction manifold (4\" BYV wafer valves) out full 4\" trunks to Bass Foam #4/#10 and the 11-jet 3\" looped header.",
       valves: {
@@ -707,31 +704,6 @@
       }
     }
   ];
-
-  const FAIL_MODE = {
-    id: "fail_demo",
-    label: "⚠ Old Shared V6 Header (Cross-Mix Fail)",
-    pumpBadge: "OLD HYD-1 REV 15 SHARED 4\" V6 HEADER",
-    modeBadge: "⚠ FAIL: 100% CALM + WAVE CROSS-MIX IN HEADER!",
-    badgeColor: "#dc2626",
-    activePipes: ["p1_suct","p2_suct","pool_rets"],
-    isFail: true,
-    kpis: [
-      ["What Happened", "P1 + P2 Merged Early", "Old shared 4\" header mixed water BEFORE V6"],
-      ["Cross-Pool Mixing", "⚠ ~100 GPM LEAK!", "Cold Wave water dumped straight into warm Calm"],
-      ["Winter Calm Heating", "BROKEN w/ Divider", "Impossible to isolate Calm & Wave filtration"],
-      ["Drew Rev 5 Fix", "Separate V5 & V10", "P1 has 3\" V5; P2 has 3\" V10 + swing -ck checks"],
-      ["Trench Count", "Still Only 2 Trunks!", "1x 4\" Calm Trunk + 1x 4\" Wave Trunk (0 extra dig)"],
-      ["3-Way Boost Vel", "5.2–5.3 ft/s PASS", "Both pumps still combine cleanly when boosting!"]
-    ],
-    explain: "⚠ WHY DREW'S SEPARATE 3\" RETURN DIVERTERS (V5 & V10) BEAT THE OLD SHARED 4\" V6 HEADER: In the old single-valve header, P1 (pulling warm Calm water) and P2 (pulling cold Wave water) merged into one pipe BEFORE V6 — cross-mixing 100 GPM continuously even during normal filtration! Giving P1 (V5) and P2 (V10) separate 3\" diverters with -ck checks on the crossover legs keeps normal Dual-Zone 100% isolated (0 GPM mix) while still letting both pumps combine into either 4\" return trunk for 1.2M BTU/hr Boost.",
-    valves: {
-      V1:"Pool (Calm)", V2:"Calm", V3:"Gas ON", V4:"Pool", V5:"⚠ MERGED IN OLD V6!", V6:"Standby",
-      V7:"Pool (Wave)", V8:"Wave", V9:"Pool", V10:"⚠ MERGED IN OLD V6!", V23:"OPEN",
-      V11:"Pool", V12:"Calm", V13:"Standby", V14:"BBQ", V15:"Dome #1", V16:"CLOSED", V17:"CLOSED", V18:"CLOSED",
-      V19:"CLOSED", V20:"CLOSED", V21:"CLOSED", V22:"CLOSED"
-    }
-  };
 
   // ============================================================================
   // 3. COMPLETE V1-V23 VALVE METADATA
@@ -857,7 +829,7 @@
   // 6. COMPUTE EFFECTIVE ACTIVE PIPES & OVERLAYS
   // ============================================================================
   function getEffectiveState() {
-    const base = currentModeId === "fail_demo" ? FAIL_MODE : (MODES.find(m => m.id === currentModeId) || MODES[0]);
+    const base = MODES.find(m => m.id === currentModeId) || MODES[0];
     const set = new Set(base.activePipes);
     const valves = { ...base.valves };
     let grotto = !!base.grottoOn || ovGrotto;
@@ -1126,7 +1098,7 @@
         const d = polyPath(pts);
         if (showActive) {
           const w = isSelected ? 6.2 : 4.4;
-          const col = base.isFail && p.id === "pool_rets" ? "#dc2626" : p.color;
+          const col = p.color;
           out.push(`<path d="${d}" fill="none" stroke="${col}" stroke-width="${w + 3}" stroke-linecap="round" stroke-linejoin="round" opacity="0.20" class="cursor-pointer" data-pipe="${p.id}"/>`);
           out.push(`<path d="${d}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" opacity="0.45" class="cursor-pointer" data-pipe="${p.id}"/>`);
           out.push(`<path d="${d}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" class="${isSelected ? 'pipe-flow-fast' : 'pipe-flow'} cursor-pointer" data-pipe="${p.id}"/>`);
@@ -1151,7 +1123,7 @@
     out.push(valveDot(368, 404, "V23", !waves, waves));
     out.push(valveDot(416, 376, "V11/12", activeSet.has("p3_suct_pool") || activeSet.has("spa_vgbs")));
     out.push(valveDot(452, 356, "V13", activeSet.has("spa_foot_calf") || activeSet.has("bbq_domes") || activeSet.has("wave_domes")));
-    out.push(valveDot(618, 224, "V5/V10", activeSet.has("pool_rets"), !!base.isFail));
+    out.push(valveDot(618, 224, "V5/V10", activeSet.has("pool_rets")));
     out.push(valveDot(995, 188, "V15", activeSet.has("bbq_domes")));
 
     // Trench Corridor Labels along bottom
@@ -1159,7 +1131,7 @@
       <g>
         <rect x="495" y="656" width="295" height="46" rx="7" fill="var(--card)" stroke="var(--border)" stroke-width="1.4"/>
         <text x="642" y="675" text-anchor="middle" font-size="12" font-weight="800" fill="var(--foreground)">SHORT WEST TRENCH CORRIDOR (85'–135')</text>
-        <text x="642" y="693" text-anchor="middle" font-size="12" font-weight="600" fill="var(--muted-foreground)">All Spa, Calm, Grotto/Slides &amp; BBQ Trunks (~750+ LF Saved)</text>
+        <text x="642" y="693" text-anchor="middle" font-size="12" font-weight="600" fill="var(--muted-foreground)">All Spa, Calm, Grotto/Slides &amp; 3" BBQ Trunks (85'–135' Direct)</text>
 
         <rect x="865" y="656" width="320" height="46" rx="7" fill="var(--card)" stroke="var(--border)" stroke-width="1.4"/>
         <text x="1025" y="675" text-anchor="middle" font-size="12" font-weight="800" fill="var(--foreground)">SOUTH WALL (25'–60') &amp; EAST TRENCH (95'–190')</text>
@@ -1174,7 +1146,7 @@
       // Top band (y = 62)
       [16,  62, 216, 52, "3x Wave Domes (4\" Stub)", activeSet.has("wave_domes") ? "ACTIVE: 155 GPM @ 4.0 ft/s" : "0 PSI (Off-Hours Wave Clean)", "#14b8a6", 312, 168, "wave_domes", activeSet.has("wave_domes")],
       [244, 62, 246, 52, "5x HP21405T (P2 Rev-Ret + P1)", (p1HeatOn || p2HeatOn) ? (waves ? "4x ON • HP #5 Paused via R1" : "700k BTU Solar HPs Balanced") : "Standby", "#ea580c", 442, 162, "pool_rets", p1HeatOn || p2HeatOn],
-      [500, 62, 212, 52, "V3: H500FDN 500k Gas", (valves.V3 || "").includes("GAS") ? "GAS ON (+500k • 5m Cool)" : "BYPASSED (Saves 9' Head)", "#dc2626", 604, 162, "pool_rets", (valves.V3 || "").includes("GAS")],
+      [500, 62, 212, 52, "V3: H500FDN 500k Gas", (valves.V3 || "").includes("GAS") ? "GAS ON (+500k • 5m Cool)" : "AUTO-BYPASSED (Full Flow)", "#dc2626", 604, 162, "pool_rets", (valves.V3 || "").includes("GAS")],
       [722, 62, 224, 52, "BBQ Island: V15 + 2HP Blower", activeSet.has("bbq_domes") ? valves.V15 : (activeSet.has("bbq_air") ? "2HP Blower (+29\" Hartford)" : "2x Domes + Blower Standby"), "#0d9488", 978, 176, "bbq_domes", activeSet.has("bbq_domes") || activeSet.has("bbq_air")],
       [956, 62, 260, 52, "10'-0\" Raised 360 Overflow Spa", activeSet.has("spa_foot_calf") ? "ALL-ON: 368 GPM (37 Jets+Air)" : (activeSet.has("spa_arcs") ? "QUICK-HEAT: 207 GPM (1.2M)" : "15-25 GPM 360 Glass Mirror"), "#059669", 1130, 198, "spa_arcs", spaActive],
       [1226,62, 318, 52, "13-Jet Bellagio Dry Beach (17 HP)", belOn ? "SHOW ON: 550 GPM (2x MK300 + 11x FPK)" : "Standby • Wind Trim Anemometer", "#7c3aed", 1255, 195, "bellagio", belOn],
@@ -1185,11 +1157,11 @@
       [14, 282, 212, 54, "P3 (4HP): V11 & V12 (3\" PSV3S3)", activeSet.has("spa_foot_calf") ? "V11: 4\" SPA VGB#3 (161 GPM)" : `V12: ${valves.V12}`, "#1e40af", 410, 376, "p3_suct_pool", activeSet.has("p3_suct_pool") || activeSet.has("spa_foot_calf")],
       [14, 350, 212, 54, "V13: 4\" 0-PSI Spa Byp / F3+F4", activeSet.has("spa_foot_calf") ? "0-PSI BYPASS (161G • 4.1fps)" : (activeSet.has("bbq_domes") || activeSet.has("wave_domes") ? "F3+F4 PARALLEL (1,050 sf)" : "Standby"), "#059669", 446, 356, "spa_foot_calf", activeSet.has("spa_foot_calf") || activeSet.has("bbq_domes") || activeSet.has("wave_domes")],
       [14, 418, 212, 54, "P4 Falls & P5 Slides + 2\" PRV", grotto ? "ON: 195G Falls + 75G Slides" : "Calm Deep VGBs • PRV Guard", "#0284c7", 482, 338, "grotto_falls", grotto],
-      [14, 486, 212, 56, "Bellagio 6\" Floor Hdr (Z=11\")", belOn ? "550 GPM @ 4.62 fps • 4\" BYVs" : "0\" Loss of 53-1/2\" Aisle!", "#7c3aed", 542, 282, "bellagio", belOn],
+      [14, 486, 212, 56, "Bellagio 6\" Floor Hdr (Z=11\")", belOn ? "550 GPM @ 4.62 fps • 4\" BYVs" : "Holds Full 53-1/2\" NEC Aisle", "#7c3aed", 542, 282, "bellagio", belOn],
       [14, 556, 212, 56, "2x Upright HydraPure + CHEM", (valves.V1 || "").includes("SPA") ? "UV ON • CHEM LOCKED OUT!" : "Inline UV • Dual Cl/CO2 Tap", "#0284c7", 642, 290, "pool_rets", true],
 
       // Center Gap Callouts (x = 716, w = 204 -> right edge 920, clear of BBQ at 964 & Grotto at 938!)
-      [716, 134, 204, 54, "V5 & V10: 3-Way Heat Returns", base.isFail ? "⚠ FAIL: OLD V6 CROSS-MIX!" : `P1->${valves.V5.replace('4" ','').replace(' Trunk','')} | P2->${valves.V10.replace('4" ','').replace(' Trunk','')}`, base.isFail ? "#dc2626" : "#ea580c", 622, 224, "pool_rets", activeSet.has("pool_rets")],
+      [716, 134, 204, 54, "V5 & V10: 3-Way Heat Returns", `P1->${valves.V5.replace('4" ','').replace(' Trunk','')} | P2->${valves.V10.replace('4" ','').replace(' Trunk','')}`, "#ea580c", 622, 224, "pool_rets", activeSet.has("pool_rets")],
       [716, 198, 204, 54, "1-1/2\" Pad Mirror Spillover", activeSet.has("spillover") ? "OPEN: 15-25 GPM Glass Sheen" : "Check Valve (-ck) Blocked", "#f59e0b", 690, 335, "spillover", activeSet.has("spillover")],
       [716, 456, 204, 56, "Murphy S1895/A (LOGO! 8.4)", waves ? "50HP ON • R1->HP#5 • Q7->V23" : "Cat6 Modbus TCP Ready", "#eab308", 688, 520, "p2_suct", waves],
 
@@ -1282,7 +1254,7 @@
     // Explanation banner
     const eb = document.getElementById("explainBanner");
     eb.textContent = base.explain;
-    eb.style.borderColor = base.isFail ? "#dc2626" : "var(--border)";
+    eb.style.borderColor = "var(--border)";
 
     // Panels visibility
     document.getElementById("isoPanel").classList.toggle("hidden", activeTab !== "iso");
@@ -1336,7 +1308,7 @@
     document.getElementById("valveTableBody").innerHTML = VALVE_META.map(([vid, psize, ctrl, desc]) => {
       const state = valves[vid] || "Standby";
       const isShut = state.includes("CLOSED") || state.includes("Standby") || state.includes("Isolated");
-      const badgeCol = state.includes("⚠") || state.includes("AUTO-CLOSED") ? "#dc2626" : (isShut ? "var(--muted-foreground)" : "#059669");
+      const badgeCol = state.includes("AUTO-CLOSED") ? "#dc2626" : (isShut ? "var(--muted-foreground)" : "#059669");
       return `
         <tr class="border-b border-[var(--card-border)]">
           <td class="py-1.5 px-2.5 font-extrabold">${vid}</td>
@@ -1402,12 +1374,6 @@
   document.getElementById("ovGrotto").onclick = () => { ovGrotto = !ovGrotto; renderAll(); };
   document.getElementById("ovBellagio").onclick = () => { ovBellagio = !ovBellagio; renderAll(); };
   document.getElementById("ovWaves").onclick = () => { ovWaves = !ovWaves; renderAll(); };
-  document.getElementById("btnFailDemo").onclick = () => {
-    stopAuto();
-    currentModeId = (currentModeId === "fail_demo") ? "normal" : "fail_demo";
-    tracedPipeId = "active";
-    renderAll();
-  };
   document.getElementById("tabIso").onclick = () => { activeTab = "iso"; renderAll(); };
   document.getElementById("tabMatrix").onclick = () => { activeTab = "matrix"; renderAll(); };
 
